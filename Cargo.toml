@@ -2,10 +2,14 @@
 name = "gpui-theme"
 version = "0.1.0"
 edition = "2024"
+# 与 padnav 系列统一取 1.98（本 crate 自己用更老的编译器也能编）
+rust-version = "1.98"
 license = "MIT OR Apache-2.0"
 authors = ["Liangdi <wu@liangdi.me>"]
 repository = "https://github.com/ferrole/gpui-theme"
 description = "GPUI 应用的运行时多主题库（框架无关核心）— anyemu 与 autokey 共享"
+keywords = ["gpui", "theme", "theming", "gui"]
+categories = ["gui"]
 
 [dependencies]
 serde = { version = "1", features = ["derive"] }
