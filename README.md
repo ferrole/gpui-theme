@@ -2,8 +2,8 @@
 
 GPUI 应用的运行时多主题库（框架无关核心）。**零 gpui 依赖**——token 函数
 返回 `u32` / `f32` 原始值，任何 GPUI 发行版（gpui 0.2 / gpui-kit…）都能包
-一层 `rgb()` 使用。目前被 [anyemu](../../) 与 [autokey](../../../autokey)
-共享（path 依赖，代码在本仓库内，不发布 crates.io）。
+一层 `rgb()` 使用。目前被 anyemu、autokey 与 padnav（padnav-gpui）三个项目
+共享，尚未发布到 crates.io。
 
 内置 7 套主题：**暗夜 / 科幻 / 8bit / 磷光 / 奶白（浅色）/ GameBoy / PICO-8**。
 

@@ -3,6 +3,8 @@ name = "gpui-theme"
 version = "0.1.0"
 edition = "2024"
 license = "MIT OR Apache-2.0"
+authors = ["Liangdi <wu@liangdi.me>"]
+repository = "https://github.com/ferrole/gpui-theme"
 description = "GPUI 应用的运行时多主题库（框架无关核心）— anyemu 与 autokey 共享"
 
 [dependencies]
